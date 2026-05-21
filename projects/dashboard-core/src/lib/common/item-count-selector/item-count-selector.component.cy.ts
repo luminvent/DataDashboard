@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { ItemCountSelectorComponent } from '@eclipse-edc/dashboard-core';
+import { ItemCountSelectorComponent } from '@luminvent/dashboard-core';
 
 describe('ItemCountSelectorComponent', () => {
   it('should display the correct label', () => {

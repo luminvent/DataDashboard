@@ -12,7 +12,7 @@
  *
  */
 
-import { AlertComponent } from '@eclipse-edc/dashboard-core';
+import { AlertComponent } from '@luminvent/dashboard-core';
 import { createOutputSpy, mount } from 'cypress/angular';
 
 it('alert displayed', () => {

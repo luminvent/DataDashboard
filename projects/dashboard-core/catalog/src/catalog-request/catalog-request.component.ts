@@ -13,7 +13,7 @@
  */
 
 import { Component, ElementRef, EventEmitter, Input, OnDestroy, Output, ViewChild, inject } from '@angular/core';
-import { DashboardStateService, EdcConfig, ModalAndAlertService } from '@eclipse-edc/dashboard-core';
+import { DashboardStateService, EdcConfig, ModalAndAlertService } from '@luminvent/dashboard-core';
 import { FormsModule } from '@angular/forms';
 import { CatalogRequest } from '@think-it-labs/edc-connector-client/dist/src/entities/catalog';
 import { AsyncPipe, NgClass } from '@angular/common';

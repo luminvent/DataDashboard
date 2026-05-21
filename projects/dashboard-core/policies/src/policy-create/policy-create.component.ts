@@ -16,7 +16,7 @@ import { Component, EventEmitter, Input, OnChanges, Output, inject } from '@angu
 import { NgClass } from '@angular/common';
 import { FormBuilder, FormGroup, FormsModule } from '@angular/forms';
 import { PolicyService } from '../policy.service';
-import { AlertComponent } from '@eclipse-edc/dashboard-core';
+import { AlertComponent } from '@luminvent/dashboard-core';
 import { PolicyType } from '@think-it-labs/edc-connector-client/dist/src/entities/policy/policy';
 import {
   compact,

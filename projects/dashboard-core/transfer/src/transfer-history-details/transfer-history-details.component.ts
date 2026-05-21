@@ -13,7 +13,7 @@
  */
 
 import { Component, Input, OnChanges, SimpleChanges } from '@angular/core';
-import { JsonObjectTableComponent } from '@eclipse-edc/dashboard-core';
+import { JsonObjectTableComponent } from '@luminvent/dashboard-core';
 import { JsonValue } from '@angular-devkit/core';
 import { compact, TransferProcess } from '@think-it-labs/edc-connector-client';
 import { DatePipe, NgClass } from '@angular/common';

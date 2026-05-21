@@ -17,7 +17,7 @@ import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges, injec
 import { TransferProcess, TransferProcessStates } from '@think-it-labs/edc-connector-client';
 import { DatePipe, NgClass } from '@angular/common';
 import { TransferHistoryDetailsComponent } from '../transfer-history-details/transfer-history-details.component';
-import { DeleteConfirmComponent, ModalAndAlertService } from '@eclipse-edc/dashboard-core';
+import { DeleteConfirmComponent, ModalAndAlertService } from '@luminvent/dashboard-core';
 
 @Component({
   selector: 'lib-transfer-history-table',

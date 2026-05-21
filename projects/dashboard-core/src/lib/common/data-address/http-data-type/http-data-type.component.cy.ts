@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { HttpDataTypeComponent } from '@eclipse-edc/dashboard-core';
+import { HttpDataTypeComponent } from '@luminvent/dashboard-core';
 
 it('should show enter valid url label', () => {
   mount(HttpDataTypeComponent);

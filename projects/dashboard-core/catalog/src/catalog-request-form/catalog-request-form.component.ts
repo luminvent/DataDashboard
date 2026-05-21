@@ -15,7 +15,7 @@
 import { Component, EventEmitter, OnInit, Output, inject } from '@angular/core';
 import { CatalogRequest } from '@think-it-labs/edc-connector-client/dist/src/entities/catalog';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
-import { DashboardStateService, DID_WEB_REGEX, URL_REGEX } from '@eclipse-edc/dashboard-core';
+import { DashboardStateService, DID_WEB_REGEX, URL_REGEX } from '@luminvent/dashboard-core';
 import { AsyncPipe, NgClass } from '@angular/common';
 import { firstValueFrom } from 'rxjs';
 

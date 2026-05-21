@@ -35,7 +35,7 @@ import {
   JsonldViewerComponent,
   ModalAndAlertService,
   PaginationComponent,
-} from '@eclipse-edc/dashboard-core';
+} from '@luminvent/dashboard-core';
 import { CatalogDataset } from '../catalog-dataset';
 import { CatalogCardComponent } from '../catalog-card/catalog-card.component';
 import { ContractNegotiationComponent } from '../contract-negotiation/contract-negotiation.component';

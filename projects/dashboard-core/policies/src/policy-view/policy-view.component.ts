@@ -25,7 +25,7 @@ import {
   JsonldViewerComponent,
   ModalAndAlertService,
   PaginationComponent,
-} from '@eclipse-edc/dashboard-core';
+} from '@luminvent/dashboard-core';
 import { PolicyCreateComponent } from '../policy-create/policy-create.component';
 import { PolicyCardComponent } from '../policy-card/policy-card.component';
 

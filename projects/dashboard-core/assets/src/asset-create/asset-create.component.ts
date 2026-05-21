@@ -30,7 +30,7 @@ import {
   DataTypeInputComponent,
   JsonObjectInputComponent,
   JsonObjectTableComponent,
-} from '@eclipse-edc/dashboard-core';
+} from '@luminvent/dashboard-core';
 import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { JsonValue } from '@angular-devkit/core';
 

@@ -12,7 +12,7 @@
  *
  */
 
-import { ConsumerProviderSwitchComponent } from '@eclipse-edc/dashboard-core'; // Adjust the import path if necessary
+import { ConsumerProviderSwitchComponent } from '@luminvent/dashboard-core'; // Adjust the import path if necessary
 import { createOutputSpy, mount } from 'cypress/angular';
 
 describe('ConsumerProviderSwitchComponent', () => {

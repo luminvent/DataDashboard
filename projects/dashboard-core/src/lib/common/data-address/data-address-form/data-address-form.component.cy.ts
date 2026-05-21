@@ -14,7 +14,7 @@
 
 import { createOutputSpy, mount } from 'cypress/angular';
 import { FormGroup } from '@angular/forms';
-import { DataAddressFormComponent, FallbackDataTypeComponent, HttpDataTypeComponent } from '@eclipse-edc/dashboard-core';
+import { DataAddressFormComponent, FallbackDataTypeComponent, HttpDataTypeComponent } from '@luminvent/dashboard-core';
 
 const mountComponent = () => {
   const parentForm = new FormGroup({});

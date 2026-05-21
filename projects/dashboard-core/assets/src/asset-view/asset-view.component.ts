@@ -25,7 +25,7 @@ import {
   JsonldViewerComponent,
   ModalAndAlertService,
   PaginationComponent,
-} from '@eclipse-edc/dashboard-core';
+} from '@luminvent/dashboard-core';
 import { AssetCreateComponent } from '../asset-create/asset-create.component';
 import { AssetCardComponent } from '../asset-card/asset-card.component';
 

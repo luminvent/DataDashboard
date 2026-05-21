@@ -25,8 +25,8 @@ import {
 } from '@think-it-labs/edc-connector-client';
 import { ContractDefinitionsService } from '../contract-definitions.service';
 import { FormBuilder, FormControl, FormGroup, FormsModule, ReactiveFormsModule, Validators } from '@angular/forms';
-import { AlertComponent, ModalAndAlertService, MultiselectWithSearchComponent } from '@eclipse-edc/dashboard-core';
-import { AssetService } from '@eclipse-edc/dashboard-core/assets';
+import { AlertComponent, ModalAndAlertService, MultiselectWithSearchComponent } from '@luminvent/dashboard-core';
+import { AssetService } from '@luminvent/dashboard-core/assets';
 import { from, map, Observable, of } from 'rxjs';
 import { AsyncPipe, NgClass } from '@angular/common';
 

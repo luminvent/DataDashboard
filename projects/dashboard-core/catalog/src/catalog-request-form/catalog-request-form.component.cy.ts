@@ -12,7 +12,7 @@
  *
  */
 
-import { CatalogRequestFormComponent } from '@eclipse-edc/dashboard-core/catalog';
+import { CatalogRequestFormComponent } from '@luminvent/dashboard-core/catalog';
 
 describe('CatalogRequestFormComponent', () => {
   it('should mount', () => {

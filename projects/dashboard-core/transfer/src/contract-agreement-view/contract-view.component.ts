@@ -24,7 +24,7 @@ import {
   ModalAndAlertService,
   PaginationComponent,
   Pair,
-} from '@eclipse-edc/dashboard-core';
+} from '@luminvent/dashboard-core';
 import { ContractAndTransferService } from '../contract-and-transfer.service';
 import { ContractAgreementCardComponent } from '../contract-agreement-card/contract-agreement-card.component';
 import { AsyncPipe, NgClass } from '@angular/common';

@@ -14,7 +14,7 @@
 
 import { mount } from 'cypress/angular';
 import { FormGroup } from '@angular/forms';
-import { DataTypeInputComponent } from '@eclipse-edc/dashboard-core';
+import { DataTypeInputComponent } from '@luminvent/dashboard-core';
 
 it('should add the form control on ngOnChanges', () => {
   const parentForm = new FormGroup({});

@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { PaginationComponent } from '@eclipse-edc/dashboard-core';
+import { PaginationComponent } from '@luminvent/dashboard-core';
 
 describe('PaginationComponent', () => {
   const testItems = Array.from({ length: 25 }, (_, i) => `Item ${i + 1}`);

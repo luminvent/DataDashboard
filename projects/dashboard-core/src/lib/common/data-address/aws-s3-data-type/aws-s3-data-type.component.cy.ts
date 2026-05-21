@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { AwsS3DataTypeComponent } from '@eclipse-edc/dashboard-core';
+import { AwsS3DataTypeComponent } from '@luminvent/dashboard-core';
 
 it('should have region, bucket and object path invalid on load', () => {
   mount(AwsS3DataTypeComponent);

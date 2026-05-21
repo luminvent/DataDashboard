@@ -13,7 +13,7 @@
  */
 
 import { Injectable, inject } from '@angular/core';
-import { EdcClientService } from '@eclipse-edc/dashboard-core';
+import { EdcClientService } from '@luminvent/dashboard-core';
 import {
   compact,
   ContractAgreement,

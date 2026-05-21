@@ -24,7 +24,7 @@ import {
   ItemCountSelectorComponent,
   ModalAndAlertService,
   PaginationComponent,
-} from '@eclipse-edc/dashboard-core';
+} from '@luminvent/dashboard-core';
 import { ContractAndTransferService } from '../contract-and-transfer.service';
 
 @Component({

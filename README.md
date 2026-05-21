@@ -2,7 +2,7 @@
 
 ℹ️ _This repository does not contain production-grade code and is only intended for demonstration purposes._
 
-EDC Data Dashboard is a dev frontend application for [EDC Management API](https://github.com/eclipse-edc/Connector).
+EDC Data Dashboard is a dev frontend application for [EDC Management API](https://github.com/luminvent/Connector).
 
 ## Table of content
 
@@ -96,8 +96,8 @@ For more details how this works, have a look at the [app.config.ts](src/app/app.
 ## Docker
 The dashboard will be available at `http://localhost:8080`
 
-1. `docker build -t eclipse-edc/data-dashboard .`
-2. `docker run -p 8080:8080 -v $PWD/public/config/:/app/config -v $PWD/nginx.conf:/etc/nginx/conf.d/default.conf eclipse-edc/data-dashboard`
+1. `docker build -t luminvent/data-dashboard .`
+2. `docker run -p 8080:8080 -v $PWD/public/config/:/app/config -v $PWD/nginx.conf:/etc/nginx/conf.d/default.conf luminvent/data-dashboard`
 
 ## Angular dev server
 To run the data dashboard, you have to execute the following commands.
@@ -136,15 +136,15 @@ When the library is published to your registry, perform the following steps in t
     ```
 - Add the library to your project:
     ```shell
-    echo @eclipse-edc:registry=<your-registry-url> >> .npmrc
-    npm i @eclipse-edc/dashboard-core
+    echo @luminvent:registry=<your-registry-url> >> .npmrc
+    npm i @luminvent/dashboard-core
     ```
 - Add the library and material-symbols to the `styles.css` to ensure that all utility classes used in the library are added to the generated css, e.g.:
     ```css
     @import 'tailwindcss';
     @import 'material-symbols/rounded.css';
     @plugin 'daisyui';
-    @source '../node_modules/@eclipse-edc/dashboard-core/';
+    @source '../node_modules/@luminvent/dashboard-core/';
     ```
 - The wrapper application in this repository can guide you how to use the library.
 
@@ -161,5 +161,5 @@ DaisyUI provides a [theme generator](https://daisyui.com/theme-generator/) that 
 
 # Contributing
 
-See [how to contribute](https://github.com/eclipse-edc/docs/blob/main/CONTRIBUTING.md) for details.
+See [how to contribute](https://github.com/luminvent/docs/blob/main/CONTRIBUTING.md) for details.
 

@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { FallbackDataTypeComponent } from '@eclipse-edc/dashboard-core';
+import { FallbackDataTypeComponent } from '@luminvent/dashboard-core';
 
 it('should change the data address', () => {
   mount(FallbackDataTypeComponent, {

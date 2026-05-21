@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { ConnectorConfigFormComponent, EdcConfig } from '@eclipse-edc/dashboard-core';
+import { ConnectorConfigFormComponent, EdcConfig } from '@luminvent/dashboard-core';
 
 describe('Test ConnectorConfigFormComponent', () => {
   context('Toggling extra controls', () => {

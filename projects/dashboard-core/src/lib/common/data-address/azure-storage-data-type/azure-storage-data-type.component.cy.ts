@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { AzureStorageDataTypeComponent } from '@eclipse-edc/dashboard-core';
+import { AzureStorageDataTypeComponent } from '@luminvent/dashboard-core';
 
 it('should have account, container and blob path invalid on load', () => {
   mount(AzureStorageDataTypeComponent);

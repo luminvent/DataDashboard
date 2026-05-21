@@ -35,7 +35,7 @@ import { Observable, of, Subject, takeUntil } from 'rxjs';
 import { AsyncPipe, NgClass } from '@angular/common';
 import { FormBuilder, FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ContractAgreementCardComponent } from '../contract-agreement-card/contract-agreement-card.component';
-import { AlertComponent, DataAddressFormComponent } from '@eclipse-edc/dashboard-core';
+import { AlertComponent, DataAddressFormComponent } from '@luminvent/dashboard-core';
 
 @Component({
   selector: 'lib-transfer-create',

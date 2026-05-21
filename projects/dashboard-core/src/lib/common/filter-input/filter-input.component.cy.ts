@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { FilterInputComponent } from '@eclipse-edc/dashboard-core';
+import { FilterInputComponent } from '@luminvent/dashboard-core';
 
 describe('FilterInputComponent', () => {
   it('should display the input field with the correct placeholder', () => {

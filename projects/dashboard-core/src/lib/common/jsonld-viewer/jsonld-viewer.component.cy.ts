@@ -13,7 +13,7 @@
  */
 
 import { mount } from 'cypress/angular';
-import { JsonldViewerComponent } from '@eclipse-edc/dashboard-core';
+import { JsonldViewerComponent } from '@luminvent/dashboard-core';
 import { JsonLdObject } from '@think-it-labs/edc-connector-client';
 
 describe('JsonldViewerComponent', () => {

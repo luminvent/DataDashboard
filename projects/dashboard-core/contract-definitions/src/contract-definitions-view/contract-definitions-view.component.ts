@@ -25,7 +25,7 @@ import {
   JsonldViewerComponent,
   ModalAndAlertService,
   PaginationComponent,
-} from '@eclipse-edc/dashboard-core';
+} from '@luminvent/dashboard-core';
 import { ContractDefinitionCreateComponent } from '../contract-definition-create/contract-definition-create.component';
 import { ContractDefinitionCardComponent } from '../contract-definition-card/contract-definition-card.component';
 

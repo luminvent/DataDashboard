@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { JsonObjectInputComponent } from '@eclipse-edc/dashboard-core';
+import { JsonObjectInputComponent } from '@luminvent/dashboard-core';
 
 describe('JsonObjectInputComponent', () => {
   it('should display the json object table if object is provided', () => {

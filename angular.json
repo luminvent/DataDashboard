@@ -159,7 +159,7 @@
         }
       }
     },
-    "@eclipse-edc/dashboard-core": {
+    "@luminvent/dashboard-core": {
       "projectType": "library",
       "root": "projects/dashboard-core",
       "sourceRoot": "projects/dashboard-core/src",

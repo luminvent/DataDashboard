@@ -14,7 +14,7 @@
 
 import { TestBed } from '@angular/core/testing';
 import { ContractAndTransferService } from './contract-and-transfer.service';
-import { EdcClientService } from '@eclipse-edc/dashboard-core';
+import { EdcClientService } from '@luminvent/dashboard-core';
 import { ContractAgreement, ContractNegotiation } from '@think-it-labs/edc-connector-client';
 
 describe('ContractAgreementService', () => {

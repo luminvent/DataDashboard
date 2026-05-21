@@ -12,7 +12,7 @@
  *
  */
 
-import { DeleteConfirmComponent } from '@eclipse-edc/dashboard-core'; // Adjust the import path if necessary
+import { DeleteConfirmComponent } from '@luminvent/dashboard-core'; // Adjust the import path if necessary
 import { createOutputSpy, mount } from 'cypress/angular';
 
 describe('DeleteConfirmComponent', () => {

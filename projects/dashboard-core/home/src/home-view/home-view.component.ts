@@ -13,7 +13,7 @@
  */
 
 import { Component, inject } from '@angular/core';
-import { DashboardStateService } from '@eclipse-edc/dashboard-core';
+import { DashboardStateService } from '@luminvent/dashboard-core';
 import { AsyncPipe } from '@angular/common';
 import { Router } from '@angular/router';
 

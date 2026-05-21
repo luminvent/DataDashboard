@@ -16,7 +16,7 @@ import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges, injec
 import { compact, EdcConnectorClientError, IdResponse } from '@think-it-labs/edc-connector-client';
 import { AsyncPipe, NgClass } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { AlertComponent, JsonObjectTableComponent } from '@eclipse-edc/dashboard-core';
+import { AlertComponent, JsonObjectTableComponent } from '@luminvent/dashboard-core';
 import { CatalogService } from '../catalog.service';
 import { ContractNegotiationRequest } from '@think-it-labs/edc-connector-client/dist/src/entities';
 import { CatalogDataset } from '../catalog-dataset';

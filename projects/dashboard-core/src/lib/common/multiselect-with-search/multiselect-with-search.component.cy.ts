@@ -13,7 +13,7 @@
  */
 
 import { createOutputSpy, mount } from 'cypress/angular';
-import { MultiselectWithSearchComponent } from '@eclipse-edc/dashboard-core';
+import { MultiselectWithSearchComponent } from '@luminvent/dashboard-core';
 
 describe('MultiselectWithSearchComponent', () => {
   const testItems = ['Option 1', 'Option 2', 'Option 3'];

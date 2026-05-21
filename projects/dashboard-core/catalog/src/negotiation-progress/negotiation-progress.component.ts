@@ -16,7 +16,7 @@ import { Component, Input, OnChanges, OnDestroy, inject } from '@angular/core';
 import { IdResponse, TransferProcessStates } from '@think-it-labs/edc-connector-client';
 import { NgClass } from '@angular/common';
 import { CatalogService } from '../catalog.service';
-import { ModalAndAlertService } from '@eclipse-edc/dashboard-core';
+import { ModalAndAlertService } from '@luminvent/dashboard-core';
 import { Router } from '@angular/router';
 
 @Component({
